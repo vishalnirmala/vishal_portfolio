@@ -471,22 +471,6 @@ pre {
 .code-string { color: #86efac; }
 .code-function { color: #7dd3fc; }
 
-.floating-card {
-  position: absolute;
-  right: -14px;
-  bottom: 6px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 13px 18px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  box-shadow: var(--shadow);
-  font-size: 0.88rem;
-  font-weight: 700;
-}
-
 .status-dot {
   width: 9px;
   height: 9px;
@@ -876,6 +860,13 @@ pre {
   margin-bottom: 5px;
 }
 
+/* Profile photo sits in the left column on desktop */
+@media (min-width: 901px) {
+  .hero-visual {
+    order: -1;
+  }
+}
+
 /* Scroll reveal (classes added by script.js; safe without JS) */
 .reveal {
   opacity: 0;
@@ -989,10 +980,6 @@ pre {
 
   .hero-profile-photo {
     width: min(300px, 100%);
-  }
-
-  .floating-card {
-    right: 10px;
   }
 
   .section-tinted {
