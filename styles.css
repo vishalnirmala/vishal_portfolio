@@ -415,6 +415,13 @@ pre {
   font-weight: 800;
 }
 
+.profile-photo {
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  padding: 0;
+}
+
 .about-copy {
   padding: 12px 0;
 }
