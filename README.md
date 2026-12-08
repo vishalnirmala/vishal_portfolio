@@ -13,6 +13,23 @@ No build step or package installation is required. Open `index.html` in a browse
 - Keep project claims accurate; add screenshots, live demos, and outcomes when available.
 - Add only verified experience, education, certifications, and contact information.
 
+### UI at a glance (what to edit where)
+
+| To change… | Edit in… |
+| --- | --- |
+| Text, sections, projects, links | `index.html` |
+| Colors (`--accent`, `--accent-2`), fonts, spacing, card hover effects | `:root` variables and component rules in `styles.css` |
+| Mobile layout (menu breakpoint) | `@media (max-width: 680px)` in `styles.css` |
+| Dark / light theme, mobile menu, scroll animations | `script.js` |
+| Browser tab icon | `assets/favicon.svg` |
+| Photo | Replace `assets/profile.jpeg` (keep the same filename, or update the `src` in `index.html`) |
+
+Features: sticky blurred header with active-section highlighting, mobile hamburger
+menu, dark-mode toggle (remembers your choice), hero profile card with skill chip,
+scroll-reveal animations (disabled for reduced-motion users), custom gradient
+project/skill cards, SEO/Open Graph tags, a custom `404.html`, and a `.nojekyll`
+file so GitHub Pages serves the site exactly as-is.
+
 ## Replace or update the résumé
 
 1. Replace `resume.pdf` with an updated PDF using the same filename, or update the `href`.
@@ -23,11 +40,15 @@ No build step or package installation is required. Open `index.html` in a browse
 
 Repository: https://github.com/vishalnirmala/vishal_portfolio
 
+This site is already live: pushing to `main` automatically redeploys it.
+
 1. Push the `main` branch.
-2. In GitHub, open **Settings → Pages**.
+2. In GitHub, open **Settings → Pages** (one-time setup).
 3. Under **Build and deployment**, select **Deploy from a branch**.
 4. Select **`main`** and **`/ (root)`**, then save.
 
 Project-page URL: **https://vishalnirmala.github.io/vishal_portfolio/**
+
+After pushing, wait about a minute, then hard-refresh (Ctrl+F5) the live URL to see the update.
 
 For a root user site at `https://vishalnirmala.github.io`, use a repository named `vishalnirmala.github.io` instead. If a framework is added later, configure its base path for this repository name; this template uses relative paths and needs no base-path configuration.

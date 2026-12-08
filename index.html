@@ -4,7 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Vishal P is an embedded engineer with experience in automotive embedded systems, embedded C, STM32, CAN, and building automation. View projects, experience, résumé, and contact information.">
+    <meta name="theme-color" content="#4f46e5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://vishalnirmala.github.io/vishal_portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vishal P | Embedded Engineer">
+    <meta property="og:description" content="Embedded C, STM32, CANoe, BACnet and Modbus — automotive embedded systems and building automation.">
+    <meta property="og:url" content="https://vishalnirmala.github.io/vishal_portfolio/">
+    <meta property="og:image" content="https://vishalnirmala.github.io/vishal_portfolio/assets/profile.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
     <title>Vishal P | Embedded Engineer</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -12,8 +22,11 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Vishal P, back to top">V</a>
-      <nav aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Vishal P, back to top">
+        <span class="brand-mark" aria-hidden="true">VP</span>
+        <span class="brand-text">Vishal&nbsp;P</span>
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
@@ -21,12 +34,16 @@
         <a href="#resume">Résumé</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">☰ Menu</button>
+      </div>
     </header>
 
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
+          <p class="status-pill"><span class="status-dot" aria-hidden="true"></span> Open to Automotive Embedded roles</p>
           <p class="eyebrow">Embedded Engineer · Automotive &amp; Building Systems</p>
           <h1 id="hero-title">Hi, I’m <span>Vishal P</span>.</h1>
           <p class="lede">
@@ -42,11 +59,18 @@
             <li><a href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
             <li><a href="mailto:vishalnirmala66@gmail.com">Email <span aria-hidden="true">→</span></a></li>
             <li><a href="https://www.linkedin.com/in/vishalpalgovu" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
-            <li><a href="tel:+919003764512">Call <span aria-hidden="true">→</span></a></li>
+            <li><a href="tel:+919003764516">Call <span aria-hidden="true">→</span></a></li>
+          </ul>
+          <ul class="hero-chips" aria-label="Core skills">
+            <li>Embedded C</li>
+            <li>STM32</li>
+            <li>CANoe · CAN</li>
+            <li>BACnet · Modbus</li>
           </ul>
         </div>
         <div class="hero-visual hero-profile-visual">
-          <img class="hero-profile-photo" src="assets/profile.jpeg" alt="Profile picture of Vishal P" width="960" height="1280">
+          <img class="hero-profile-photo" src="assets/profile.jpeg" alt="Profile picture of Vishal P" width="960" height="1280" fetchpriority="high">
+          <p class="floating-card"><span class="status-dot" aria-hidden="true"></span> Embedded C · STM32 · CAN</p>
         </div>
       </section>
 
@@ -57,6 +81,7 @@
         </div>
         <div class="about-grid">
           <div class="profile-panel">
+            <div class="avatar" aria-hidden="true">VP</div>
             <div>
               <h3>Vishal P</h3>
               <p>@vishalnirmala</p>
@@ -149,7 +174,7 @@
               <span class="project-tag">This Portfolio</span>
             </div>
             <h3><a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">vishal_portfolio</a></h3>
-            <p>Responsive static portfolio built with HTML, CSS, and JavaScript; deployed with GitHub Pages.</p>
+            <p>Modern responsive portfolio with dark mode, scroll animations, and mobile navigation — built with HTML, CSS, and JavaScript; deployed with GitHub Pages.</p>
             <div class="project-links">
               <a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">Source code ↗</a>
               <a href="https://vishalnirmala.github.io/vishal_portfolio/" target="_blank" rel="noreferrer">Live site ↗</a>
@@ -280,7 +305,7 @@
           <a class="button button-primary" href="mailto:vishalnirmala66@gmail.com">Email me</a>
           <a class="button" href="https://www.linkedin.com/in/vishalpalgovu" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a class="button" href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a class="button" href="tel:+919003764512">+91 9003764516</a>
+          <a class="button" href="tel:+919003764516">+91 9003764516</a>
         </div>
       </section>
     </main>
