@@ -700,12 +700,6 @@ pre {
   margin-bottom: 5px;
 }
 
-@media (min-width: 901px) {
-  .hero-profile-visual {
-    order: -1;
-  }
-}
-
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
