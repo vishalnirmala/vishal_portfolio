@@ -25,7 +25,9 @@ No build step or package installation is required. Open `index.html` in a browse
 | Photo | Replace `assets/profile.jpeg` (keep the same filename, or update the `src` in `index.html`) |
 
 Features: sticky blurred header with active-section highlighting, mobile hamburger
-menu, dark-mode toggle (remembers your choice), gradient-ringed hero profile photo,
+menu, dark-mode toggle (remembers your choice), gradient-ringed hero profile photo
+(reframed in `styles.css` via the `.hero-profile-photo` transform), small-box grid
+background throughout the page,
 scroll-reveal animations (disabled for reduced-motion users), custom gradient
 project/skill cards, SEO/Open Graph tags, a custom `404.html`, and a `.nojekyll`
 file so GitHub Pages serves the site exactly as-is.
