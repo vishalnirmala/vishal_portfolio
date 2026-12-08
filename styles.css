@@ -436,14 +436,13 @@ h3 {
   /* No border-radius here on purpose: the wrapper clips to a circle, and a
      radius on the scaled photo would leave a gap at the ring. */
   object-fit: cover;
-  object-position: center top;
-  /* Reframe the photo inside the circle: zoom in on the face area and shift it
-     left (in the original photo the head is on the right side of the frame).
-     transform-origin is the center of the face crop, translate moves that
-     point to the circle's center, scale zooms. The wrapper clips overflow.
-     To reframe later, adjust scale (zoom) and the translate percentages. */
-  transform: translate(-10.4%, 7.3%) scale(1.35);
-  transform-origin: 60.4% 42.7%;
+  /* Portrait photo (3:4) cropped to the circle. The transform zooms on the
+     face and recenters it in the ring; transform-origin is the face position
+     inside the square element. To reframe later, adjust scale (zoom) and the
+     translate percentages. */
+  object-position: center 12%;
+  transform: translate(0, 10%) scale(1.5);
+  transform-origin: 50% 32%;
 }
 
 .code-card {
