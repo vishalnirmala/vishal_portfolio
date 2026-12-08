@@ -297,7 +297,7 @@ h3 {
   border-radius: 50%;
   box-shadow: var(--shadow);
   object-fit: cover;
-  object-position: center;
+  object-position: center top;
 }
 
 .code-card {
