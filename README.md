@@ -26,7 +26,9 @@ No build step or package installation is required. Open `index.html` in a browse
 
 Features: sticky blurred header with active-section highlighting, mobile hamburger
 menu, dark-mode toggle (remembers your choice), gradient-ringed hero profile photo,
-scroll-reveal animations (disabled for reduced-motion users), custom gradient
+numbered section headings with gradient underlines, a scroll progress bar, and a
+floating back-to-top button, scroll-reveal animations (disabled for reduced-motion
+users), custom gradient
 project/skill cards, SEO/Open Graph tags, a custom `404.html`, and a `.nojekyll`
 file so GitHub Pages serves the site exactly as-is.
 

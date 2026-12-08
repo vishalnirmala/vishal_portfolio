@@ -34,13 +34,27 @@ if (year) {
   year.textContent = String(new Date().getFullYear());
 }
 
-/* Sticky header shadow after scrolling */
+/* Sticky header shadow, scroll progress bar, back-to-top button */
 const header = document.querySelector(".site-header");
+const progressBar = document.querySelector(".scroll-progress");
+const backToTop = document.querySelector(".back-to-top");
+
 function onScroll() {
   header.classList.toggle("scrolled", window.scrollY > 8);
+
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? window.scrollY / scrollable : 0;
+  progressBar.style.transform = `scaleX(${progress})`;
+
+  backToTop.classList.toggle("visible", window.scrollY > 600);
 }
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
+
+backToTop.addEventListener("click", () => {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+});
 
 /* Mobile navigation menu */
 const menuToggle = document.querySelector(".menu-toggle");
