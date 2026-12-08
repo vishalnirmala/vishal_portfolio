@@ -1,6 +1,6 @@
-# Vishal Portfolio
+# Vishal P Portfolio
 
-A responsive, dependency-free static portfolio website built with HTML, CSS, and JavaScript.
+A responsive, dependency-free static portfolio website built with HTML, CSS, and JavaScript. Content, experience, projects, skills, contact details, and `resume.pdf` were added from `resume17_11.pdf`.
 
 ## Preview
 
@@ -8,22 +8,16 @@ No build step or package installation is required. Open `index.html` in a browse
 
 ## Customize
 
-- Replace the introductory copy, project descriptions, skills, and contact details in `index.html`.
+- Edit introductory copy, project descriptions, skills, and contact details in `index.html`.
 - Adjust colors, spacing, and typography in `styles.css`.
 - Keep project claims accurate; add screenshots, live demos, and outcomes when available.
-- Add only verified experience, education, certifications, and contact information from your résumé.
+- Add only verified experience, education, certifications, and contact information.
 
-## Add a résumé
+## Replace or update the résumé
 
-1. Place your résumé in this folder as `resume.pdf`.
-2. Find the commented résumé download snippet in the `#resume` section of `index.html`.
-3. Replace that comment with:
-
-```html
-<a class="button button-primary" href="resume.pdf" download>Download résumé</a>
-```
-
-Also replace the placeholder résumé copy. To have me add your real details, provide your résumé PDF, plain-text résumé, or its contents.
+1. Replace `resume.pdf` with an updated PDF using the same filename, or update the `href`.
+2. Commit and push the PDF and any corresponding content changes in `index.html`.
+3. The `#resume`, hero, and contact sections already include résumé download links.
 
 ## Deploy with GitHub Pages
 

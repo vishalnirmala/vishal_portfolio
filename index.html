@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Vishal's software development portfolio, projects, résumé, and contact information.">
-    <title>Vishal | Portfolio</title>
+    <meta name="description" content="Vishal P is an embedded engineer with experience in automotive embedded systems, embedded C, STM32, CAN, and building automation. View projects, experience, résumé, and contact information.">
+    <title>Vishal P | Embedded Engineer</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
@@ -12,10 +12,11 @@
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Vishal, back to top">V</a>
+      <a class="brand" href="#top" aria-label="Vishal P, back to top">V</a>
       <nav aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#resume">Résumé</a>
         <a href="#contact">Contact</a>
@@ -26,35 +27,38 @@
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">Software development portfolio</p>
-          <h1 id="hero-title">Hi, I’m <span>Vishal</span>.</h1>
+          <p class="eyebrow">Embedded Engineer · Automotive &amp; Building Systems</p>
+          <h1 id="hero-title">Hi, I’m <span>Vishal P</span>.</h1>
           <p class="lede">
-            I’m building practical projects and learning C programming. This space is ready for my
-            background, experience, résumé, and project stories.
+            Electronics and Communication Engineering graduate with hands-on experience in embedded C,
+            STM32, automotive communication, and building automation. Seeking an Automotive Embedded
+            Systems or Embedded Software Development role to apply real-world project expertise.
           </p>
           <div class="actions">
             <a class="button button-primary" href="#projects">View projects</a>
-            <a class="button" href="#resume">Résumé</a>
+            <a class="button" href="resume.pdf" download>Download résumé</a>
           </div>
-          <ul class="social-links" aria-label="Profiles">
+          <ul class="social-links" aria-label="Profiles and contact">
             <li><a href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
-            <li><a href="#contact">Contact <span aria-hidden="true">→</span></a></li>
+            <li><a href="mailto:vishalnirmala66@gmail.com">Email <span aria-hidden="true">→</span></a></li>
+            <li><a href="tel:+919003764512">Call <span aria-hidden="true">→</span></a></li>
           </ul>
         </div>
         <div class="hero-visual" aria-hidden="true">
           <div class="code-card">
             <div class="window-bar"><span></span><span></span><span></span></div>
-            <pre><code><span class="code-muted">// hello.c</span>
-<span class="code-keyword">#include</span> <span class="code-string">&lt;stdio.h&gt;</span>
+            <pre><code><span class="code-muted">// embedded_c.c</span>
+<span class="code-keyword">#include</span> <span class="code-string">&lt;stdint.h&gt;</span>
+<span class="code-keyword">#include</span> <span class="code-string">"stm32f4xx_hal.h"</span>
 
-<span class="code-keyword">int</span> <span class="code-function">main</span>(<span class="code-keyword">void</span>) {
-    printf(<span class="code-string">"Hello, world!\n"</span>);
-    <span class="code-keyword">return</span> 0;
+<span class="code-keyword">void</span> <span class="code-function">sample_sensor</span>(<span class="code-keyword">void</span>) {
+    uint32_t value = HAL_ADC_GetValue(ADC1);
+    <span class="code-function">process_temperature</span>(value);
 }</code></pre>
           </div>
           <div class="floating-card">
             <span class="status-dot"></span>
-            Building in public
+            Embedded C · STM32 · CAN
           </div>
         </div>
       </section>
@@ -62,27 +66,32 @@
       <section class="section" id="about" aria-labelledby="about-title">
         <div class="section-heading">
           <p class="eyebrow">About</p>
-          <h2 id="about-title">A place for my story</h2>
+          <h2 id="about-title">Engineering with real-world systems</h2>
         </div>
         <div class="about-grid">
           <div class="profile-panel">
             <div class="avatar" aria-hidden="true">V</div>
             <div>
-              <h3>Vishal</h3>
+              <h3>Vishal P</h3>
               <p>@vishalnirmala</p>
-              <p>Erode</p>
+              <p>Thanjavur, Tamil Nadu</p>
             </div>
             <a class="button button-small" href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">GitHub profile ↗</a>
           </div>
           <div class="about-copy">
             <p>
-              Add your professional background, education, interests, and current goals here. A short
-              introduction can explain what you build, the problems you enjoy solving, and the kind of
-              work you are looking for.
+              Motivated Electronics and Communication Engineering graduate with hands-on experience in
+              automotive embedded systems, embedded C, and STM32 microcontrollers. Skilled in CAN, UART,
+              SPI, I2C, Modbus RTU/TCP, and BACnet communication protocols.
             </p>
             <p>
-              Your résumé can supply verified details about experience, projects, skills, certifications,
-              and education. Until then, this template does not assume or invent any of those claims.
+              Experience includes building automation, BMS service, HVAC commissioning, field-device
+              integration, automotive testing, embedded firmware, sensor interfacing, and protocol-level
+              diagnostics. Interested in automotive embedded systems and embedded software development.
+            </p>
+            <p class="education-note">
+              <strong>Education:</strong> B.E. Electronics and Communication Engineering, Government
+              College of Engineering, Erode · 2021–2025 · CGPA 7.63 · HSC 89% · SSLC 85%
             </p>
           </div>
         </div>
@@ -91,85 +100,186 @@
       <section class="section section-tinted" id="projects" aria-labelledby="projects-title">
         <div class="section-heading">
           <p class="eyebrow">Projects</p>
-          <h2 id="projects-title">Things I’m building</h2>
-          <p>Add screenshots, live demos, outcomes, and technologies as your projects develop.</p>
+          <h2 id="projects-title">Selected technical work</h2>
+          <p>Projects from my résumé, plus practical learning repositories on GitHub.</p>
         </div>
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-card-top">
               <span class="project-number">01</span>
-              <span class="project-tag">Portfolio</span>
+              <span class="project-tag">Computer Vision · Embedded</span>
             </div>
-            <h3><a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">vishal_portfolio</a></h3>
-            <p>This personal portfolio website. Add project highlights, images, and a link to the published site.</p>
-            <div class="project-links">
-              <a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">Source code ↗</a>
-            </div>
+            <h3>Vehicle Number Plate Detection and Speed Detector</h3>
+            <p>
+              Prototype vehicle number-plate recognition and speed-detection system using Python, OpenCV,
+              and ESP32-CAM. Integrated IR sensors, an LCD, real-time monitoring, image processing, and
+              automatic overspeeding reports over Wi-Fi.
+            </p>
+            <div class="tech-list" aria-label="Technologies"><span>Python</span><span>OpenCV</span><span>ESP32-CAM</span><span>IR</span><span>LCD</span></div>
           </article>
 
           <article class="project-card">
             <div class="project-card-top">
               <span class="project-number">02</span>
-              <span class="project-tag">C programming</span>
+              <span class="project-tag">STM32 · Predictive Maintenance</span>
             </div>
-            <h3><a href="https://github.com/vishalnirmala/C_programming" target="_blank" rel="noreferrer">C_programming</a></h3>
-            <p>Repository for learning C as a beginner. Add examples, exercises, screenshots, and what you learned.</p>
-            <div class="project-links">
-              <a href="https://github.com/vishalnirmala/C_programming" target="_blank" rel="noreferrer">Source code ↗</a>
-            </div>
+            <h3>Machine Health Monitoring System</h3>
+            <p>
+              Real-time monitoring of temperature, vibration, sound, and current using an STM32
+              microcontroller. Detects abnormal conditions to support predictive maintenance, reduce
+              downtime, improve reliability, and provide early fault detection.
+            </p>
+            <div class="tech-list" aria-label="Technologies"><span>STM32</span><span>Embedded C</span><span>Sensors</span><span>Real-time</span></div>
           </article>
 
           <article class="project-card">
             <div class="project-card-top">
               <span class="project-number">03</span>
-              <span class="project-tag">C programming</span>
+              <span class="project-tag">Embedded · Communication</span>
             </div>
-            <h3><a href="https://github.com/vishalnirmala/C_programming__" target="_blank" rel="noreferrer">C_programming__</a></h3>
-            <p>C programming practice repository. Add a summary, sample programs, and learning outcomes.</p>
+            <h3>Deaf Dumb Audible Project</h3>
+            <p>
+              Communication system that converts radio signals into audible speech to help bridge
+              communication for deaf and dumb individuals.
+            </p>
+            <div class="tech-list" aria-label="Technologies"><span>Embedded</span><span>Radio</span><span>Audio</span></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card-top">
+              <span class="project-number">04</span>
+              <span class="project-tag">C Programming</span>
+            </div>
+            <h3><a href="https://github.com/vishalnirmala/C_programming" target="_blank" rel="noreferrer">C Programming Practice</a></h3>
+            <p>Repository for learning C as a beginner.</p>
             <div class="project-links">
-              <a href="https://github.com/vishalnirmala/C_programming__" target="_blank" rel="noreferrer">Source code ↗</a>
+              <a href="https://github.com/vishalnirmala/C_programming" target="_blank" rel="noreferrer">Source code ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card project-card-wide">
+            <div class="project-card-top">
+              <span class="project-number">05</span>
+              <span class="project-tag">This Portfolio</span>
+            </div>
+            <h3><a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">vishal_portfolio</a></h3>
+            <p>Responsive static portfolio built with HTML, CSS, and JavaScript; deployed with GitHub Pages.</p>
+            <div class="project-links">
+              <a href="https://github.com/vishalnirmala/vishal_portfolio" target="_blank" rel="noreferrer">Source code ↗</a>
+              <a href="https://vishalnirmala.github.io/vishal_portfolio/" target="_blank" rel="noreferrer">Live site ↗</a>
             </div>
           </article>
         </div>
       </section>
 
-      <section class="section" id="skills" aria-labelledby="skills-title">
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Internships and work</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <p class="timeline-period">SEP 2025 – SEP 2026</p>
+            <div>
+              <h3>BMS Service Engineer</h3>
+              <p class="timeline-org">Schneider Electric (under Bellfast)</p>
+              <ul>
+                <li>Created points and developed AHU graphics; monitored HVAC systems.</li>
+                <li>Implemented AHU control logic, alarms, sequencing, and temperature control.</li>
+                <li>Configured Schneider Electric EcoStruxure Building Operation (EBO).</li>
+                <li>Integrated and commissioned BACnet, Modbus RTU/TCP, RS485, and Ethernet field devices.</li>
+                <li>Commissioned and troubleshot EST3 Fire Alarm Systems and Pelco IP cameras.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-period">FEB 2025 – MAY 2025</p>
+            <div>
+              <h3>Automotive Embedded Systems Intern</h3>
+              <p class="timeline-org">ANCIT, Dindigul</p>
+              <ul>
+                <li>Developed real-time embedded applications in Embedded C for STM32.</li>
+                <li>Configured peripherals using STM32CubeIDE; built firmware with Keil µVision.</li>
+                <li>Implemented ADC, UART, PWM, temperature sensing, and real-time monitoring.</li>
+                <li>Used CANoe for database creation, graphics, CAPL/C, and automotive testing.</li>
+                <li>Validated TPMS, Airbag, and Cruise Control using CAN communication.</li>
+                <li>Studied ECU architecture, CAN, network topology, and protocol-level diagnostics.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-period">JUL 2024 – AUG 2024</p>
+            <div>
+              <h3>Embedded Systems Intern</h3>
+              <p class="timeline-org">Pantech, Chennai</p>
+              <ul>
+                <li>Programmed ARM Cortex-M4 microcontrollers in Embedded C.</li>
+                <li>Built applications using I2C, UART, SPI, Arduino, GPIO, and sensor interfacing.</li>
+                <li>Implemented ultrasonic, IR, temperature, and sensor-based projects.</li>
+                <li>Performed peripheral integration, real-time data acquisition, and embedded debugging.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <p class="timeline-period">ONE-MONTH INTERNSHIP</p>
+            <div>
+              <h3>Intern, Vanadium Redox Flow Battery</h3>
+              <p class="timeline-org">High Energy Batteries (HEB), India Limited, Trichy</p>
+              <ul>
+                <li>Assisted with VRFB assembly, dismantling, charging, and discharging.</li>
+                <li>Followed standard operating procedures for safety and battery testing.</li>
+                <li>Learned VRFB working principles, components, and basic testing.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-tinted" id="skills" aria-labelledby="skills-title">
         <div class="section-heading">
           <p class="eyebrow">Skills</p>
-          <h2 id="skills-title">Tools and technologies</h2>
-          <p>Replace these examples with skills you can demonstrate, and add your proficiency or evidence.</p>
+          <h2 id="skills-title">Tools, protocols, and technologies</h2>
         </div>
         <ul class="skills-grid">
-          <li><span class="skill-icon">C</span><strong>C programming</strong><small>Learning and practice</small></li>
-          <li><span class="skill-icon">Git</span><strong>Git</strong><small>Version control</small></li>
-          <li><span class="skill-icon">GH</span><strong>GitHub</strong><small>Repositories and collaboration</small></li>
-          <li><span class="skill-icon">+</span><strong>Add your skills</strong><small>Languages, tools, and frameworks</small></li>
-          <li><span class="skill-icon">+</span><strong>Add your skills</strong><small>Databases, cloud, testing, and more</small></li>
-          <li><span class="skill-icon">+</span><strong>Add your skills</strong><small>Strengths backed by projects</small></li>
+          <li><span class="skill-icon">C</span><strong>C &amp; Embedded C</strong><small>Firmware and practical programming</small></li>
+          <li><span class="skill-icon">STM</span><strong>STM32</strong><small>CubeIDE · CubeMX · peripherals</small></li>
+          <li><span class="skill-icon">Keil</span><strong>Keil µVision5</strong><small>Firmware development and debugging</small></li>
+          <li><span class="skill-icon">CAN</span><strong>CANoe + CAPL</strong><small>Databases · graphics · testing · CAPL/C</small></li>
+          <li><span class="skill-icon">CAN</span><strong>CAN &amp; Automotive</strong><small>TPMS · Airbag · Cruise Control · ECU</small></li>
+          <li><span class="skill-icon">BAC</span><strong>BACnet</strong><small>Building automation commissioning</small></li>
+          <li><span class="skill-icon">MOD</span><strong>Modbus RTU/TCP</strong><small>Field-device integration</small></li>
+          <li><span class="skill-icon">UART</span><strong>UART · I2C · SPI</strong><small>Peripherals and communication</small></li>
+          <li><span class="skill-icon">RS</span><strong>RS485 · Ethernet</strong><small>Networking and protocol diagnostics</small></li>
+          <li><span class="skill-icon">ADC</span><strong>ADC · PWM</strong><small>Sensors and real-time control</small></li>
+          <li><span class="skill-icon">EBO</span><strong>Schneider EBO</strong><small>EcoStruxure Building Operation</small></li>
+          <li><span class="skill-icon">BMS</span><strong>BMS · HVAC</strong><small>Control logic · alarms · sequencing</small></li>
+          <li><span class="skill-icon">FAS</span><strong>Fire &amp; Cameras</strong><small>EST3 FAS · Pelco IP commissioning</small></li>
+          <li><span class="skill-icon">Py</span><strong>Python · OpenCV</strong><small>Image processing prototypes</small></li>
+          <li><span class="skill-icon">ESP</span><strong>ESP32-CAM · Arduino</strong><small>Embedded prototyping</small></li>
+          <li><span class="skill-icon">OS</span><strong>Linux</strong><small>Embedded development environment</small></li>
         </ul>
       </section>
 
-      <section class="section section-tinted" id="resume" aria-labelledby="resume-title">
+      <section class="section" id="resume" aria-labelledby="resume-title">
         <div class="section-heading">
           <p class="eyebrow">Résumé</p>
           <h2 id="resume-title">Experience and qualifications</h2>
         </div>
         <div class="resume-panel">
           <div>
-            <h3>Your résumé goes here</h3>
-            <p>
-              Send your résumé PDF or paste its contents to add verified experience, education, projects,
-              certifications, and contact details. A downloadable version can be added at <code>resume.pdf</code>.
-            </p>
+            <h3>Download my full résumé</h3>
+            <p>Two-page résumé covering embedded engineering experience, automotive testing, building automation, projects, skills, and education.</p>
             <ul class="check-list">
-              <li>Professional summary</li>
-              <li>Experience and education</li>
-              <li>Projects and technical skills</li>
-              <li>Downloadable PDF</li>
+              <li>Automotive Embedded Systems</li>
+              <li>Embedded C · STM32 · CAN</li>
+              <li>BMS · HVAC · BACnet · Modbus</li>
+              <li>Projects, internships, and education</li>
             </ul>
           </div>
-          <!-- With a real resume.pdf in this folder, add:
-               <a class="button button-primary" href="resume.pdf" download>Download résumé</a> -->
+          <a class="button button-primary" href="resume.pdf" download>Download résumé</a>
         </div>
       </section>
 
@@ -177,18 +287,19 @@
         <p class="eyebrow">Contact</p>
         <h2 id="contact-title">Let’s connect</h2>
         <p>
-          Add your preferred email address, LinkedIn profile, contact form, or other professional links.
-          For now, you can find source code on GitHub.
+          Open to automotive embedded systems and embedded software development opportunities.
+          Reach me at <a href="mailto:vishalnirmala66@gmail.com">vishalnirmala66@gmail.com</a>.
         </p>
         <div class="actions">
-          <a class="button button-primary" href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">Visit GitHub ↗</a>
-          <a class="button" href="#resume">View résumé</a>
+          <a class="button button-primary" href="mailto:vishalnirmala66@gmail.com">Email me</a>
+          <a class="button" href="https://github.com/vishalnirmala" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a class="button" href="tel:+919003764512">+91 9003764516</a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>© <span id="year"></span> Vishal. Built with HTML, CSS, and JavaScript.</p>
+      <p>© <span id="year"></span> Vishal P. Built with HTML, CSS, and JavaScript.</p>
       <a href="#top">Back to top ↑</a>
     </footer>
   </body>
