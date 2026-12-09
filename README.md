@@ -29,7 +29,8 @@ menu, dark-mode toggle (remembers your choice), gradient-ringed hero profile pho
 numbered section headings with gradient underlines, a scroll progress bar, and a
 floating back-to-top button, scroll-reveal animations (disabled for reduced-motion
 users), custom gradient
-project/skill cards, SEO/Open Graph tags, a custom `404.html`, and a `.nojekyll`
+project/skill cards, a Three.js 3D background (floating geometric shapes and a
+grid), SEO/Open Graph tags, a custom `404.html`, and a `.nojekyll`
 file so GitHub Pages serves the site exactly as-is.
 
 ## Replace or update the résumé
