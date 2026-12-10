@@ -438,18 +438,6 @@ h1 span {
   white-space: nowrap;
 }
 
-/* Surname initial stays in the normal body font, not the display font */
-h1 span.initial {
-  background: none;
-  background-clip: border-box;
-  -webkit-background-clip: border-box;
-  color: var(--text);
-  font-family: Carlito, "Segoe UI", Arial, sans-serif;
-  font-size: 1.1em;
-  font-weight: 400;
-  letter-spacing: 0;
-}
-
 h2 {
   margin-bottom: 14px;
   font-family: "Archivo Black", "Arial Black", Carlito, sans-serif;
