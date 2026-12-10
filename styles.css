@@ -659,16 +659,15 @@ pre {
 .profile-panel,
 .project-card,
 .skills-grid li,
-.resume-panel {
+.resume-panel,
+.timeline-item {
   background: var(--surface);
-  border: 1.5px solid var(--border-strong);
-  border-radius: var(--radius);
-}
-
-/* Clearer border lines on the project cards and skill cards */
-.project-card,
-.skills-grid li {
   border: 2px solid var(--border-strong);
+  border-radius: var(--radius);
+  /* 2.5D treatment: these boxes tilt in 3D like the background layers */
+  transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg);
+  transform-style: preserve-3d;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.55), 0 14px 30px rgb(31 41 55 / 10%);
 }
 
 .profile-panel {
@@ -747,7 +746,7 @@ pre {
 .project-card:hover {
   border-color: var(--accent);
   box-shadow: var(--shadow);
-  transform: translateY(-4px);
+  transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg) translateY(-4px);
 }
 
 .project-card:hover::before {
@@ -840,7 +839,7 @@ pre {
 .skills-grid li:hover {
   border-color: var(--accent);
   box-shadow: var(--shadow);
-  transform: translateY(-3px);
+  transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg) translateY(-3px);
 }
 
 .skill-icon {
@@ -966,7 +965,7 @@ pre {
   gap: 30px;
   padding: 28px;
   background: var(--surface);
-  border: 1.5px solid var(--border-strong);
+  border: 2px solid var(--border-strong);
   border-left: 5px solid var(--accent);
   border-radius: var(--radius);
   transition: box-shadow 180ms ease, transform 180ms ease;
@@ -974,7 +973,7 @@ pre {
 
 .timeline-item:hover {
   box-shadow: var(--shadow);
-  transform: translateY(-2px);
+  transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg) translateY(-2px);
 }
 
 .timeline-period {
@@ -1099,7 +1098,7 @@ main .section {
 
 .reveal.visible {
   opacity: 1;
-  transform: none;
+  transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg);
 }
 
 @media (max-width: 900px) {
@@ -1279,5 +1278,5 @@ main .section {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  .reveal { opacity: 1; transform: perspective(900px) rotateX(1.5deg) rotateY(-1deg); }
 }
