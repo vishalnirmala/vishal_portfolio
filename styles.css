@@ -49,8 +49,8 @@ body {
   line-height: 1.65;
 }
 
-/* 3D background layer (created by bg3d.js) */
-.bg3d {
+/* 2.5D interactive background layer (created by bgfx.js) */
+.bgfx {
   position: fixed;
   top: 0;
   left: 0;
@@ -58,10 +58,61 @@ body {
   height: 100%;
   z-index: -1;
   pointer-events: none;
+  overflow: hidden;
 }
 
-.bg3d canvas {
-  display: block;
+.bgfx-layer {
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -20%;
+  right: -20%;
+  will-change: transform;
+}
+
+.bgfx-layer.layer-back {
+  background: repeating-linear-gradient(90deg, transparent 0 44px, rgb(255 255 255 / 5%) 44px 46px),
+    repeating-linear-gradient(0deg, transparent 0 44px, rgb(255 255 255 / 5%) 44px 46px);
+}
+
+.bgfx-layer.layer-mid {
+  background: linear-gradient(135deg, transparent 30%, var(--accent-soft) 50%, transparent 70%);
+}
+
+.bgfx-layer.layer-front {
+  background: radial-gradient(circle at 30% 40%, var(--accent-soft), transparent 55%),
+    radial-gradient(circle at 75% 65%, var(--accent-soft), transparent 50%);
+}
+
+.bgfx-card {
+  position: absolute;
+  width: 220px;
+  height: 140px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  backdrop-filter: blur(4px);
+  box-shadow: var(--shadow);
+  will-change: transform;
+}
+
+.bgfx-card.card-1 {
+  top: 16%;
+  left: 7%;
+}
+
+.bgfx-card.card-2 {
+  top: 58%;
+  right: 6%;
+  width: 190px;
+  height: 110px;
+}
+
+.bgfx-card.card-3 {
+  top: 42%;
+  left: 46%;
+  width: 150px;
+  height: 96px;
 }
 
 ::selection {
